@@ -1,7 +1,7 @@
 {
   "source": "https://github.com/derklaro/mc-protocol",
   "branch": "gh-pages",
-  "count": 251,
+  "count": 252,
   "versions": [
     {
       "version": "mc 1.19.1-pre-2",
@@ -2010,6 +2010,14 @@
       "date": "2026-12-08T00:28:27Z",
       "protocol": "1073742177",
       "file": "prerelease/26.4-rc-2.json"
+    },
+    {
+      "version": "26.4",
+      "kind": "stable",
+      "sha": "687ecec08116c3b303a5561ef199658cacf51766",
+      "date": "2026-12-09T00:28:24Z",
+      "protocol": "778",
+      "file": "stable/26.4.json"
     }
   ]
 }
